@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>personal portfolio</title>
+    <style>
+        body{
+            margin: 0;
+            background-color: aliceblue;
+            z-index: 3;
+            scroll-behavior: smooth;
+           
+        }
+        .first{
+            height: 6vh;
+            width: 100vw;
+            background-color: black;
+            transition: 0.3s;
+            z-index: 2; 
+            position: absolute;
+            top: 0;
+            position: fixed;
+            
+        }
+        .first h1{
+            position: absolute;
+            top: 5vh;
+            left: 40vw;
+            display: flex;
+            
+        }
+        .first1{
+            position: absolute;
+            z-index: 1;
+            top: 2vh;
+            left: 70vw;
+            display: flex;
+            gap: 30px; 
+            position: fixed;
+            width: 100%;
+            
+        }
+        .first11{
+            color: rgb(173, 202, 228);
+        }
+        .first11:hover{
+            color: fuchsia;
+            cursor: pointer;
+        }
+        .first.scrolled{
+           background-color: rgb(114, 114, 204);
+        }
+        .third{
+            position: absolute;
+            background-color: rgb(114, 114, 204);
+            width: 45vw;
+            height: 67vh;
+            top: 15vh;
+            left: 30vw;
+            border: 2px solid black;
+        }
+        .second{
+            position: absolute;
+            width: 15vw;
+            height: 30vh;
+            left: 58vw;
+            top: 25vh;
+            border-radius: 5px;
+        }
+        .second img{
+            position: absolute;
+            overflow: hidden;
+            width: 100%;
+            height: 100%;
+            border-radius: 5px;
+            border: 2px solid black;
+        }
+        .fourth h3{
+            position: absolute;
+            left: 33vw;
+            top: 20vh;
+        }
+        .fourth h1{
+            position: absolute;
+            left: 35vw;
+            top: 22vh;
+            font-size: 50px;
+        }
+        .fourth h2{
+            position: absolute;
+            left: 35vw;
+            top: 32vh;
+            font-size: 20px;
+        }
+        .fourth p{
+            position: absolute;
+            left: 35vw;
+            top: 50vh;
+            width: 300px;
+        }
+        .fifth {
+            display: flex;
+            gap: 15px;
+            }
+        .fifth a{
+            
+            width: 50px;
+            height: 50px;
+            border: 5px solid black;
+            border-radius: 20%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            color: red;
+            font-size: 25px;
+            margin-top: -50px;  
+        }
+        .fifth{
+            margin-top: 40%;
+            margin-left:40%;
+            
+            position: sticky;
+        }
+        .fifth a:hover {
+            color: darkblue;
+        }
+        .about{
+            width: 100vw;
+            height: 100vh;
+            position: absolute;
+        }
+        
+        .about h1{
+            position: absolute;
+            top: 30vh;
+            left: 45vw;
+            font-size: 50px;
+        }
+        .about p{
+            position: absolute;
+            top: 40vh;
+            left: 3vw;
+            width: 95vw;
+            font-size: xx-large;
+        }
+        
+        
+        .skill2{
+            display: grid;
+            grid-template-columns: repeat(3,2fr);
+            grid-template-rows: repeat(2,1fr);
+            flex-wrap: wrap;
+            height: 130vh;
+            padding: 50px;
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20vh;
+           
+        }
+        .skill2{
+            position:absolute;
+            top: 200vh;
+            height: 75vh;
+            align-items: center;
+            text-align: center;
+            width: 100%;
+            margin: -30px;
+        }
+        .skill2 h1{
+            position: absolute;
+            top: -4vh;
+            font-size: 40px;
+        }
+        .skill2 div{
+            width: 20vw;
+            height: 35vh;
+            background-color: rgb(114, 114, 204);
+            border-radius: 20px;
+            border: 4px solid black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            
+            
+        }
+        .skill2 div img{
+            width: 10vw;
+            height: 15vh;
+            border-radius: 10px;
+            margin-top: -10vh;
+            
+        }
+        .top{
+            position: absolute;
+            top: 25vh;
+           
+        }
+        .down{
+          position: absolute;
+          margin-top: 14vh;
+        }
+        .top1{
+            position: absolute;
+            top:30vh ;
+        }
+        .down1{
+            position: absolute;
+            top:70vh ;
+           
+        }
+        .project2{
+            position: absolute;
+            width: 100vw;
+            height: 120vh;
+            
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            top: 300vh;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+              
+        }
+        .project2 div{
+            width: 25vw;
+            height: 60vh;
+            margin-left: 5vw; 
+            background-color: rgb(114, 114, 204);
+            display: flex;
+            justify-content: center;
+            padding-top: 50px;
+            border: 3px solid black;
+            border-radius: 20px;
+            
+        }
+        .project2 div h2{
+            position: absolute;
+            top: 25vh;
+
+        }
+        .project2 div button{
+            width: 15vw;
+            height: 5vh;
+            top: 80vh;
+            position: absolute;
+            border-radius: 10px;
+            
+        }
+        .project2 div img{
+            width: 20vw;
+            height: 40vh;
+            border: 2px solid black;
+            border-radius: 10px;
+            
+        }
+        .project2 h1{
+            position: absolute;
+            top:15vh;
+            left: 45vw;
+        }
+        .contact{
+            width: 100vw;
+            height: 100vh;
+            position: absolute;
+            top: 395vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+                 
+        }
+        .contact1{
+            width: 80vw;
+            height: 60vh;
+            background-color: rgb(114, 114, 204);
+            border: 3px solid black;
+            border-radius: 20px;
+            margin-left: 40px;
+            display: flex;
+            gap:20px ;
+            
+            flex-direction: column;
+        }
+        .contact h1{
+            position: absolute;
+            top: 20vh;
+            left: 45vw;     
+        }
+        .contact1 div{
+            position:relative;
+            width: 25px;
+            height: 25px;
+            border: 8px solid rgb(8, 7, 8);
+            border-radius: 50%;
+            flex-shrink: 0;
+            top: 15vh;
+            left: 25vw;
+
+        }
+        .contact1 div h3{
+            position: absolute;
+            top: -2vh;
+            left: 0.5vw;
+        }
+        .contact1 div h2{
+            position: absolute;
+            top: -3vh;
+            left: 4vw;
+        }
+    </style>
+</head>
+<body>
+    <div class="first">
+        <h1>Explore My Portfolio</h1>
+    <nav class="first1">
+        <a class="first11" href="#Home">Home</a>
+        <a class="first11" href="#About">About</a>
+        <a class="first11" href="#Skills">Skills</a>
+        <a class="first11" href="#Project">Project</a>
+        <a class="first11" href="#Contact">Contact</a>
+    </nav>
+    
+    </div>
+    
+    <div class="third">
+    </div>
+    <div class="second"><img src="photo.jpeg" alt=""></div>
+    <div class="fourth">
+        <h3>Hello,I'm</h3>
+        <h1>Ramya R</h1>
+        <h2>Computer Science Student</h3>
+        <p>I'm a passionate and creative individual who loves to build modern websites and explore new technologies.</p>
+        <div class="fifth">
+        <a href="https://www.linkedin.com/in/ramya-ramamoorthi19"><i>in</i></a>
+        <a href="https://github.com/ramyaramamoorthi19-wq"><i>Git</i></a>
+        <a href="https://www.instagram.com/ramya865702?igsh=MTA1Y25rdWx6a3lkbw=="><i>IG</i></a>
+        </div>
+    </div>
+    <div class="about">
+        <h1>About Me</h1>
+        <p>I am Ramya. I am pursuing Engineering in the Computer Science Department. I am a passionate Web Developer with an interest in creating responsive and user-friendly websites. I have successfully completed courses in Artificial Intelligence and Data Analytics, which have enhanced my technical and analytical skills. I enjoy learning new technologies and applying them to real-world projects. I am dedicated to improving my programming knowledge and developing innovative solutions. My goal is to build a successful career in the field of technology and contribute to impactful projects.
+        </p>
+    </div>
+    <div class="skill2"><h1>SKILLS</h1>
+        <div><img src="https://tse2.mm.bing.net/th/id/OIP.sTD3jjh3OYnaOY4GJvP4SAHaHa?pid=Api&h=220&P=0" alt="">
+        <h2 class="top">HTML</h2><h3 class="top1">Beginer</h3></div>
+        <div><img src="https://tse3.mm.bing.net/th/id/OIP.fGp1jPCRDUNNTQiM0X3L6QHaGK?pid=Api&h=220&P=0" alt="">
+        <h2 class="top">PYTHON</h2><h3 class="top1">Beginer</h3></div>
+        <div><img src="https://tse2.mm.bing.net/th/id/OIP.GCJ_ph8gzBOy4L8kMsv8hQHaFj?pid=Api&h=220&P=0" alt="">
+        <h2 class="top">CSS</h2><h3 class="top1">Beginer</h3></div>
+        <div><img src="https://tse3.mm.bing.net/th/id/OIP.DEt_TbohHcb6KhpldP6vMwHaEK?pid=Api&h=220&P=0" alt="">
+        <h2 class="top">JS</h2><h3 class="top1">Beginer</h3></div>
+        <div><img src="https://tse3.mm.bing.net/th/id/OIP.W0yUZjh25vmVnAlFvBg6zgHaGL?pid=Api&h=220&P=0" alt="">
+        <h2 class="down">C</h2><h3 class="down1">Beginer</h3></div>
+        <div><img src="https://tse4.mm.bing.net/th/id/OIP.JVt34lGxmm0GAGNNL_mwBgHaHa?pid=Api&h=220&P=0" alt="">
+        <h2 class="down">MySQL</h2><h3 class="down1">Beginer</h3></div>
+    </div>
+    
+    <div class="project2">
+            <h1>My Project</h1>
+            <div><h2>Fire Detection</h2>
+                <img src="Screenshot (75).png" alt="">
+                <button onclick="window.location.href='vedio1.mp4'">view project</button></div>
+            <div><h2>Dashboard</h2>
+                <img src="Screenshot (139).png" alt="">
+                <button onclick="window.location.href='vedio2.mp4'">view project</button>
+            </div>
+            <div><h2>My Portfolio</h2>
+                <img src="photo3.png" alt="">
+                <button onclick="window.location.href='vedio3.mp4'">view project</button>
+            </div>
+    </div>
+    <div class="contact">
+        <h1>Contect Me</h1>
+        <div class="contact1">
+            <div><h3>E</h3><h2>:ramayaramamoorthi@gmail.com</h2></div>
+            <div><h3>G</h3><h2>:https://github.com/ramyaramamoorthi19-wq</h2></div>
+            <div><h3>L</h3><h2>:TamilNadu,India</h2></div>
+            <div><h3>in</h3><h2>:https://www.linkedin.com/in/ramya-ramamoorthi19</h2></div>
+            
+        </div>
+    </div>
+    
+    <script>
+        window.addEventListener("scroll", 
+        ()=> {
+        document.querySelector(".first").classList.add("scrolled");
+        });
+
+        window.addEventListener("scroll", 
+        ()=> {
+        document.querySelector(".first11").classList.add("scrolled");
+        });
+    </script>
+    
+</body>
+</html> 
